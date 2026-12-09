@@ -1,0 +1,1 @@
+Upload index.html, guide.pdf and images folder to GitHub repository root. Settings > Pages > Deploy from a branch > main / root > Save.
